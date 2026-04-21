@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm -rf /Users/jeremiah.peoples/Documents/slack-dev-blog-skill/.git)",
+      "Bash(git init *)"
+    ]
+  }
+}
